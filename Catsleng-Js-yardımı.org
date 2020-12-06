@@ -8,6 +8,3 @@ alarm().leng ("") ; Aynı terminal kodu gibi tırnak içindeki kısma alert olar
 
 text;
 text("#").leng ("") ; Diğer kodlara nazaran birazdaha değişik fakat kullanımı kolay, yapmanız gereken şey ilk tırnak içindeki kısma html dosyasında oluşturduğun herhangi bir div tagına id atamak ve o id yi ilk tırnak içindeki kısma # sonrasına yazmak, hemen ardından gelen tırnak içine ise div tagının içine yazılacak yazıyı yazmak.
-
-variable;
-variable().leng ("") ; Js de bulunan var tagının aynısı, fakat bu değişkeni sadece variant olarak çağrabilirsiniz, kullanımına gelirsek tırnak içindeki kısma değişkeni yazmak.
